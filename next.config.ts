@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "www.jamtorque.com",
+        pathname: "/products/**",
+      },
+    ],
+  },
   async redirects() {
     return [
       {
