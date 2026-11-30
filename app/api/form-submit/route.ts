@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { recordAcceptedSubmission } from "@/lib/submission-analytics";
 
 export const runtime = "nodejs";
 
@@ -110,6 +111,7 @@ export async function POST(request: NextRequest) {
       throw new Error(`JAM form relay did not confirm durable capture (${response.status}).`);
     }
 
+    recordAcceptedSubmission(request, formType);
     return NextResponse.redirect(new URL("/thank-you", request.url), 303);
   } catch (error) {
     console.error(

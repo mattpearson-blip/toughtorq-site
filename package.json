@@ -8,9 +8,11 @@
     "prebuild": "node scripts/generate-catalog.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:analytics": "node --test tests/public-analytics.test.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "2.0.1",
     "next": "16.2.2",
     "react": "19.2.4",
     "react-dom": "19.2.4"
