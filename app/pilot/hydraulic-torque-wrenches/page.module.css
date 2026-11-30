@@ -1,0 +1,64 @@
+.pilot {
+  min-height: 100vh;
+}
+
+.reviewBanner {
+  border-bottom: 1px solid #2d2d2d;
+  background: #111111;
+  color: #ffffff;
+}
+
+.reviewInner {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 28px 0;
+}
+
+.reviewLabel {
+  margin: 0 0 8px;
+  color: #ed1c24;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.reviewInner h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.45rem, 3vw, 2.25rem);
+  line-height: 1.15;
+}
+
+.reviewInner p:last-child {
+  max-width: 920px;
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, 0.76);
+  line-height: 1.7;
+}
+
+.pilot :global(div:has(> img[alt="ToughTorq square drive hydraulic torque wrench"])) {
+  background-image: url("https://www.jamtorque.com/products/hydraulic-square-drive.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.pilot :global(div:has(> img[alt="ToughTorq low-profile ratchet cassette hydraulic torque wrench"])) {
+  background-image: url("https://www.jamtorque.com/products/hydraulic-low-profile.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.pilot :global(img[alt="ToughTorq square drive hydraulic torque wrench"]),
+.pilot :global(img[alt="ToughTorq low-profile ratchet cassette hydraulic torque wrench"]) {
+  opacity: 0;
+}
+
+@media (max-width: 640px) {
+  .reviewInner {
+    width: min(100% - 24px, 1180px);
+    padding: 22px 0;
+  }
+}
