@@ -142,7 +142,6 @@ export default function BatteryTorqueGunsPage() {
                   <th className="px-4 py-4 font-semibold">L</th>
                   <th className="px-4 py-4 font-semibold">K</th>
                   <th className="px-4 py-4 font-semibold">Max Speed</th>
-                  <th className="px-4 py-4 font-semibold">Weight</th>
                 </tr>
               </thead>
 
@@ -173,9 +172,6 @@ export default function BatteryTorqueGunsPage() {
                     </td>
                     <td className="border-t border-[#dddddd] px-4 py-4 text-[#555555]">
                       {formatNumber(model.specifications.maxSpeedRpm)} rpm
-                    </td>
-                    <td className="border-t border-[#dddddd] px-4 py-4 text-[#555555]">
-                      {formatNumber(model.specifications.weightLb)} lb
                     </td>
                   </tr>
                 ))}
