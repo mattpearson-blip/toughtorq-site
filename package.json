@@ -8,7 +8,8 @@
     "prebuild": "node scripts/generate-catalog.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:branding": "node scripts/generate-catalog.mjs && node --test tests/btorq-branding.test.mjs"
   },
   "dependencies": {
     "next": "16.2.2",

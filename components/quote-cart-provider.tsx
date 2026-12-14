@@ -10,15 +10,13 @@ import {
   useState,
 } from "react";
 
-export type QuoteCartItem = {
-  id: string;
-  kind: string;
-  name: string;
-  category?: string;
-  model?: string;
-  details?: string;
-  quantity: number;
-};
+import {
+  normalizeStoredQuoteItem,
+  normalizeStoredQuoteItems,
+  type QuoteItem,
+} from "@/lib/quote-items";
+
+export type QuoteCartItem = QuoteItem;
 
 type AddQuoteItem = {
   kind?: string;
@@ -47,97 +45,6 @@ const QuoteCartContext = createContext<QuoteCartContextType | undefined>(
   undefined
 );
 
-function createItemId({
-  kind,
-  name,
-  category,
-  model,
-  details,
-}: {
-  kind: string;
-  name: string;
-  category?: string;
-  model?: string;
-  details?: string;
-}) {
-  return [kind, name, category || "", model || "", details || ""]
-    .map((value) => value.trim().toLowerCase())
-    .join("::");
-}
-
-function normalizeStoredItem(item: any): QuoteCartItem | null {
-  if (!item || typeof item !== "object") {
-    return null;
-  }
-
-  /*
-   * CURRENT CART FORMAT
-   */
-  if (item.name) {
-    const kind = String(item.kind || "Product");
-    const name = String(item.name);
-
-    const category = item.category
-      ? String(item.category)
-      : undefined;
-
-    const model = item.model
-      ? String(item.model)
-      : undefined;
-
-    const details = item.details
-      ? String(item.details)
-      : undefined;
-
-    return {
-      id:
-        item.id ||
-        createItemId({
-          kind,
-          name,
-          category,
-          model,
-          details,
-        }),
-      kind,
-      name,
-      category,
-      model,
-      details,
-      quantity: Math.max(1, Number(item.quantity) || 1),
-    };
-  }
-
-  /*
-   * LEGACY CART FORMAT
-   *
-   * Keeps earlier ToughTorq cart data working.
-   */
-  if (item.product || item.model) {
-    const name = String(item.product || item.model);
-
-    const model = item.model
-      ? String(item.model)
-      : undefined;
-
-    const kind = "Product";
-
-    return {
-      id: createItemId({
-        kind,
-        name,
-        model,
-      }),
-      kind,
-      name,
-      model,
-      quantity: Math.max(1, Number(item.quantity) || 1),
-    };
-  }
-
-  return null;
-}
-
 export function QuoteCartProvider({
   children,
 }: {
@@ -161,13 +68,7 @@ export function QuoteCartProvider({
         const parsed = JSON.parse(savedCart);
 
         if (Array.isArray(parsed)) {
-          const normalized = parsed
-            .map(normalizeStoredItem)
-            .filter(
-              (item): item is QuoteCartItem => item !== null
-            );
-
-          setItems(normalized);
+          setItems(normalizeStoredQuoteItems(parsed));
         }
       }
     } catch (error) {
@@ -252,15 +153,16 @@ export function QuoteCartProvider({
     details,
     quantity = 1,
   }: AddQuoteItem) {
-    const safeQuantity = Math.max(1, quantity);
-
-    const id = createItemId({
+    const normalizedItem = normalizeStoredQuoteItem({
       kind,
       name,
       category,
       model,
       details,
+      quantity,
     });
+    if (!normalizedItem) return;
+    const { id, quantity: safeQuantity } = normalizedItem;
 
     setItems((currentItems) => {
       const existingItem = currentItems.find(
@@ -280,15 +182,7 @@ export function QuoteCartProvider({
 
       return [
         ...currentItems,
-        {
-          id,
-          kind,
-          name,
-          category,
-          model,
-          details,
-          quantity: safeQuantity,
-        },
+        normalizedItem,
       ];
     });
 

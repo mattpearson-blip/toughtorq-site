@@ -12,11 +12,6 @@
       "type": "product"
     },
     {
-      "src": "/puller-master-set.webp",
-      "alt": "ToughTorq master hydraulic puller set",
-      "type": "product"
-    },
-    {
       "src": "/nut-splitter-mechanical.webp",
       "alt": "ToughTorq mechanical nut splitter",
       "type": "product"
@@ -27,11 +22,6 @@
       "type": "product"
     },
     {
-      "src": "/nut-splitter-heavy-duty.webp",
-      "alt": "ToughTorq heavy-duty hydraulic nut splitter",
-      "type": "product"
-    },
-    {
       "src": "/puller-adjustable-gear.webp",
       "alt": "ToughTorq adjustable hydraulic gear puller",
       "type": "product"
@@ -39,16 +29,6 @@
     {
       "src": "/puller-coupler.webp",
       "alt": "ToughTorq hydraulic coupler puller",
-      "type": "product"
-    },
-    {
-      "src": "/puller-grip-set.webp",
-      "alt": "ToughTorq grip puller set",
-      "type": "product"
-    },
-    {
-      "src": "/puller-cross-bearing-set.webp",
-      "alt": "ToughTorq cross-bearing puller set",
       "type": "product"
     }
   ],
@@ -715,13 +695,7 @@
       "model": "NS-7080",
       "displayName": "NS-7080 Heavy-Duty Hydraulic Nut Splitter",
       "description": "Heavy-duty spring-return hydraulic nut splitter for 70–80 mm nuts and M45–52 bolt range.",
-      "images": [
-        {
-          "src": "/nut-splitter-heavy-duty.webp",
-          "alt": "ToughTorq NS-7080 heavy-duty hydraulic nut splitter",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Heavy-Duty Hydraulic Nut Splitter",
         "weightLb": 81.6,
@@ -768,13 +742,7 @@
       "model": "NS-7085",
       "displayName": "NS-7085 Heavy-Duty Hydraulic Nut Splitter",
       "description": "Heavy-duty spring-return hydraulic nut splitter for 70–85 mm nuts and M45–56 bolt range.",
-      "images": [
-        {
-          "src": "/nut-splitter-heavy-duty.webp",
-          "alt": "ToughTorq NS-7085 heavy-duty hydraulic nut splitter",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Heavy-Duty Hydraulic Nut Splitter",
         "weightLb": 81.6,
@@ -821,13 +789,7 @@
       "model": "NS-7095",
       "displayName": "NS-7095 Heavy-Duty Hydraulic Nut Splitter",
       "description": "Heavy-duty spring-return hydraulic nut splitter for 70–95 mm nuts and M45–64 bolt range.",
-      "images": [
-        {
-          "src": "/nut-splitter-heavy-duty.webp",
-          "alt": "ToughTorq NS-7095 heavy-duty hydraulic nut splitter",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Heavy-Duty Hydraulic Nut Splitter",
         "weightLb": 86,
@@ -874,13 +836,7 @@
       "model": "NS-70105",
       "displayName": "NS-70105 Heavy-Duty Hydraulic Nut Splitter",
       "description": "Heavy-duty spring-return hydraulic nut splitter for 70–105 mm nuts and M45–72 bolt range.",
-      "images": [
-        {
-          "src": "/nut-splitter-heavy-duty.webp",
-          "alt": "ToughTorq NS-70105 heavy-duty hydraulic nut splitter",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Heavy-Duty Hydraulic Nut Splitter",
         "weightLb": 88.2,
@@ -927,13 +883,7 @@
       "model": "NS-110115",
       "displayName": "NS-110115 Heavy-Duty Hydraulic Nut Splitter",
       "description": "Heavy-duty spring-return hydraulic nut splitter for 110–115 mm nuts and M76–80 bolt range.",
-      "images": [
-        {
-          "src": "/nut-splitter-heavy-duty.webp",
-          "alt": "ToughTorq NS-110115 heavy-duty hydraulic nut splitter",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Heavy-Duty Hydraulic Nut Splitter",
         "weightLb": 152.1,
@@ -980,13 +930,7 @@
       "model": "NS-110130",
       "displayName": "NS-110130 Heavy-Duty Hydraulic Nut Splitter",
       "description": "Heavy-duty spring-return hydraulic nut splitter for 110–130 mm nuts and M76–90 bolt range.",
-      "images": [
-        {
-          "src": "/nut-splitter-heavy-duty.webp",
-          "alt": "ToughTorq NS-110130 heavy-duty hydraulic nut splitter",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Heavy-Duty Hydraulic Nut Splitter",
         "weightLb": 158.7,
@@ -1647,13 +1591,7 @@
       "model": "BHP-152",
       "displayName": "BHP-152 Grip Puller Set",
       "description": "8 ton hydraulic grip puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-grip-set.webp",
-          "alt": "ToughTorq BHP-152 grip puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Grip Puller Set",
         "weightLb": 48.5,
@@ -1701,13 +1639,7 @@
       "model": "BHP-251G",
       "displayName": "BHP-251G Grip Puller Set",
       "description": "20 ton hydraulic grip puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-grip-set.webp",
-          "alt": "ToughTorq BHP-251G grip puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Grip Puller Set",
         "weightLb": 123.5,
@@ -1755,13 +1687,7 @@
       "model": "BHP-351G",
       "displayName": "BHP-351G Grip Puller Set",
       "description": "30 ton hydraulic grip puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-grip-set.webp",
-          "alt": "ToughTorq BHP-351G grip puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Grip Puller Set",
         "weightLb": 200.6,
@@ -1809,13 +1735,7 @@
       "model": "BHP-551G",
       "displayName": "BHP-551G Grip Puller Set",
       "description": "50 ton hydraulic grip puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-grip-set.webp",
-          "alt": "ToughTorq BHP-551G grip puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Grip Puller Set",
         "weightLb": 352.7,
@@ -1863,13 +1783,7 @@
       "model": "BHP-162",
       "displayName": "BHP-162 Cross-Bearing Puller Set",
       "description": "8 ton hydraulic cross-bearing puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-cross-bearing-set.webp",
-          "alt": "ToughTorq BHP-162 cross-bearing puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Cross-Bearing Puller Set",
         "weightLb": 57.3,
@@ -1917,13 +1831,7 @@
       "model": "BHP-261G",
       "displayName": "BHP-261G Cross-Bearing Puller Set",
       "description": "20 ton hydraulic cross-bearing puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-cross-bearing-set.webp",
-          "alt": "ToughTorq BHP-261G cross-bearing puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Cross-Bearing Puller Set",
         "weightLb": 136.7,
@@ -1971,13 +1879,7 @@
       "model": "BHP-361G",
       "displayName": "BHP-361G Cross-Bearing Puller Set",
       "description": "30 ton hydraulic cross-bearing puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-cross-bearing-set.webp",
-          "alt": "ToughTorq BHP-361G cross-bearing puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Cross-Bearing Puller Set",
         "weightLb": 266.8,
@@ -2025,13 +1927,7 @@
       "model": "BHP-561G",
       "displayName": "BHP-561G Cross-Bearing Puller Set",
       "description": "50 ton hydraulic cross-bearing puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-cross-bearing-set.webp",
-          "alt": "ToughTorq BHP-561G cross-bearing puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Cross-Bearing Puller Set",
         "weightLb": 407.9,
@@ -2079,13 +1975,7 @@
       "model": "BHP-1752",
       "displayName": "BHP-1752 Master Puller Set",
       "description": "8 ton hydraulic master puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-master-set.webp",
-          "alt": "ToughTorq BHP-1752 master hydraulic puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Master Puller Set",
         "weightLb": 81.6,
@@ -2133,13 +2023,7 @@
       "model": "BHP-2751G",
       "displayName": "BHP-2751G Master Puller Set",
       "description": "20 ton hydraulic master puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-master-set.webp",
-          "alt": "ToughTorq BHP-2751G master hydraulic puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Master Puller Set",
         "weightLb": 198.4,
@@ -2187,13 +2071,7 @@
       "model": "BHP-3751G",
       "displayName": "BHP-3751G Master Puller Set",
       "description": "30 ton hydraulic master puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-master-set.webp",
-          "alt": "ToughTorq BHP-3751G master hydraulic puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Master Puller Set",
         "weightLb": 379.2,
@@ -2241,13 +2119,7 @@
       "model": "BHP-5751G",
       "displayName": "BHP-5751G Master Puller Set",
       "description": "50 ton hydraulic master puller set supplied as a matched puller system.",
-      "images": [
-        {
-          "src": "/puller-master-set.webp",
-          "alt": "ToughTorq BHP-5751G master hydraulic puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {
         "series": "Master Puller Set",
         "weightLb": 657,
@@ -2383,13 +2255,7 @@
       "group": "Removal Tool Family",
       "displayName": "Heavy-Duty Hydraulic Nut Splitters",
       "description": "High-capacity tri-blade hydraulic nut splitters with interchangeable heads.",
-      "images": [
-        {
-          "src": "/nut-splitter-heavy-duty.webp",
-          "alt": "ToughTorq heavy-duty hydraulic nut splitter",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {},
       "active": true,
       "public": true,
@@ -2403,13 +2269,7 @@
       "group": "Removal Tool Family",
       "displayName": "Grip Puller Sets",
       "description": "Hydraulic jaw puller systems for bearings, gears, and mounted components.",
-      "images": [
-        {
-          "src": "/puller-grip-set.webp",
-          "alt": "ToughTorq grip puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {},
       "active": true,
       "public": true,
@@ -2423,13 +2283,7 @@
       "group": "Removal Tool Family",
       "displayName": "Cross-Bearing Puller Sets",
       "description": "Hydraulic cross-bearing puller systems for controlled component removal.",
-      "images": [
-        {
-          "src": "/puller-cross-bearing-set.webp",
-          "alt": "ToughTorq cross-bearing puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {},
       "active": true,
       "public": true,
@@ -2443,13 +2297,7 @@
       "group": "Removal Tool Family",
       "displayName": "Master Puller Sets",
       "description": "Complete hydraulic puller sets combining multiple puller configurations.",
-      "images": [
-        {
-          "src": "/puller-master-set.webp",
-          "alt": "ToughTorq master hydraulic puller set",
-          "type": "product"
-        }
-      ],
+      "images": [],
       "specifications": {},
       "active": true,
       "public": true,
@@ -2519,5 +2367,5 @@
     "ToughTorq/Kashon nut splitter, puller-set, coupler-puller, and adjustable gear-puller tables"
   ],
   "lastVerifiedAt": "2026-10-05",
-  "catalogVersion": "2026.10"
+  "catalogVersion": "2026.12"
 }
