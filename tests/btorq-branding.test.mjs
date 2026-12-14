@@ -30,22 +30,22 @@ const battery = catalog.products.find((family) => family.id === "battery-torque-
 const aliases = [
   ["BT05-350", "BTORQ350"],
   ["BT10-700", "BTORQ700"],
-  ["BT15-1000", "BTORQ1000"],
-  ["BT15-1100", "BTORQ1000"],
+  ["BT15-1000", "BTORQ1100"],
+  ["BT15-1100", "BTORQ1100"],
   ["BT20-1500", "BTORQ1500"],
   ["BT30-2200", "BTORQ2200"],
-  ["BT40-2900", "BTORQ2900"],
-  ["BT40-3000", "BTORQ2900"],
+  ["BT40-2900", "BTORQ3000"],
+  ["BT40-3000", "BTORQ3000"],
   ["BT50-3600", "BTORQ3600"],
-  ["BT60-4400", "BTORQ4400"],
-  ["BT60-4500", "BTORQ4400"],
+  ["BT60-4400", "BTORQ5000"],
+  ["BT60-4500", "BTORQ5000"],
   ["BT80-6000", "BTORQ6000"],
 ];
 
 test("all published battery models use the approved BTORQ size names", () => {
   assert.deepEqual(battery.models.map(({ model }) => model), [
-    "BTORQ350", "BTORQ700", "BTORQ1000", "BTORQ1500", "BTORQ2200",
-    "BTORQ2900", "BTORQ3600", "BTORQ4400", "BTORQ6000",
+    "BTORQ350", "BTORQ700", "BTORQ1100", "BTORQ1500", "BTORQ2200",
+    "BTORQ3000", "BTORQ3600", "BTORQ5000", "BTORQ6000",
   ]);
   for (const model of battery.models) {
     assert.equal(model.id, model.model.toLowerCase());
@@ -74,16 +74,16 @@ test("normalization preserves current names, other products, and unrecognized mo
 test("saved carts retain quantities and custom details while renamed duplicates combine", () => {
   const items = normalizeStoredQuoteItems([
     { product: "Digital Battery Torque Gun", model: "BT15-1100", quantity: 2 },
-    { id: "old-id", kind: "Product", name: "Digital Battery Torque Gun", model: "BTORQ1000", quantity: 3 },
+    { id: "old-id", kind: "Product", name: "Digital Battery Torque Gun", model: "BTORQ1100", quantity: 3 },
     { kind: "Product", name: "BT Series", model: "BT40-3000", details: "Use BT40-3000 with custom arm", quantity: 4 },
     { kind: "Accessory", name: "Hydraulic Hose", details: "20 ft Twin-Line Hose", quantity: 2 },
   ]);
   assert.equal(items.length, 3);
-  assert.equal(items[0].model, "BTORQ1000");
+  assert.equal(items[0].model, "BTORQ1100");
   assert.equal(items[0].quantity, 5);
   assert.equal(items[1].name, "BTORQ Series");
-  assert.equal(items[1].model, "BTORQ2900");
-  assert.equal(items[1].details, "Use BTORQ2900 with custom arm");
+  assert.equal(items[1].model, "BTORQ3000");
+  assert.equal(items[1].details, "Use BTORQ3000 with custom arm");
   assert.equal(items[1].quantity, 4);
   assert.equal(items[2].details, "20 ft Twin-Line Hose");
   assert.equal(items[2].quantity, 2);
