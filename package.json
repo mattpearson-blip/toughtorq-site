@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "catalog": "node scripts/generate-catalog.mjs",
-    "prebuild": "node scripts/generate-catalog.mjs",
+    "catalog": "node scripts/generate-catalog.mjs && node scripts/generate-btorq-cutsheet.mjs",
+    "prebuild": "node scripts/generate-catalog.mjs && node scripts/generate-btorq-cutsheet.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
