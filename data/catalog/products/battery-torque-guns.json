@@ -164,14 +164,14 @@
       "lastVerifiedAt": "2026-10-05"
     },
     {
-      "id": "btorq1000",
-      "model": "BTORQ1000",
-      "displayName": "BTORQ1000 Digital Battery Torque Gun",
+      "id": "btorq1100",
+      "model": "BTORQ1100",
+      "displayName": "BTORQ1100 Digital Battery Torque Gun",
       "description": "Digital battery torque gun rated from 133 to 1,106 ft-lb.",
       "images": [
         {
           "src": "/toughtorq-btorq-battery-torque-gun.png",
-          "alt": "ToughTorq BTORQ1000 digital battery torque gun",
+          "alt": "ToughTorq BTORQ1100 digital battery torque gun",
           "type": "product"
         }
       ],
@@ -359,14 +359,14 @@
       "lastVerifiedAt": "2026-10-05"
     },
     {
-      "id": "btorq2900",
-      "model": "BTORQ2900",
-      "displayName": "BTORQ2900 Digital Battery Torque Gun",
+      "id": "btorq3000",
+      "model": "BTORQ3000",
+      "displayName": "BTORQ3000 Digital Battery Torque Gun",
       "description": "Digital battery torque gun rated from 479 to 2,950 ft-lb.",
       "images": [
         {
           "src": "/toughtorq-btorq-battery-torque-gun.png",
-          "alt": "ToughTorq BTORQ2900 digital battery torque gun",
+          "alt": "ToughTorq BTORQ3000 digital battery torque gun",
           "type": "product"
         }
       ],
@@ -489,14 +489,14 @@
       "lastVerifiedAt": "2026-10-05"
     },
     {
-      "id": "btorq4400",
-      "model": "BTORQ4400",
-      "displayName": "BTORQ4400 Digital Battery Torque Gun",
+      "id": "btorq5000",
+      "model": "BTORQ5000",
+      "displayName": "BTORQ5000 Digital Battery Torque Gun",
       "description": "Digital battery torque gun rated from 811 to 4,425 ft-lb.",
       "images": [
         {
           "src": "/toughtorq-btorq-battery-torque-gun.png",
-          "alt": "ToughTorq BTORQ4400 digital battery torque gun",
+          "alt": "ToughTorq BTORQ5000 digital battery torque gun",
           "type": "product"
         }
       ],
