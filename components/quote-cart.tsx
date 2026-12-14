@@ -4,131 +4,14 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { FormEvent, useEffect, useMemo, useState } from "react";
 
-type QuoteItem = {
-  id: string;
-  kind: string;
-  name: string;
-  category?: string;
-  model?: string;
-  details?: string;
-  quantity: number;
-};
+import { normalizeBatteryProductName } from "@/lib/battery-product-names";
+import {
+  createQuoteItemId,
+  normalizeStoredQuoteItems,
+  type QuoteItem,
+} from "@/lib/quote-items";
 
 const STORAGE_KEY = "toughtorq-quote-cart";
-
-/*
-|--------------------------------------------------------------------------
-| CREATE UNIQUE CART ID
-|--------------------------------------------------------------------------
-|
-| Different models, accessories, services, and products can all coexist.
-|
-*/
-
-function createItemId({
-  kind,
-  name,
-  category,
-  model,
-  details,
-}: {
-  kind: string;
-  name: string;
-  category?: string;
-  model?: string;
-  details?: string;
-}) {
-  return [
-    kind,
-    name,
-    category || "",
-    model || "",
-    details || "",
-  ]
-    .map((value) => value.trim().toLowerCase())
-    .join("::");
-}
-
-/*
-|--------------------------------------------------------------------------
-| NORMALIZE OLD CART ITEMS
-|--------------------------------------------------------------------------
-|
-| This keeps carts created by the earlier version of the website working.
-|
-*/
-
-function normalizeStoredItem(item: any): QuoteItem | null {
-  if (!item || typeof item !== "object") {
-    return null;
-  }
-
-  /*
-   * NEW CART FORMAT
-   */
-  if (item.name) {
-    const kind = item.kind || "Product";
-    const name = String(item.name);
-    const category = item.category
-      ? String(item.category)
-      : undefined;
-    const model = item.model
-      ? String(item.model)
-      : undefined;
-    const details = item.details
-      ? String(item.details)
-      : undefined;
-
-    return {
-      id:
-        item.id ||
-        createItemId({
-          kind,
-          name,
-          category,
-          model,
-          details,
-        }),
-      kind,
-      name,
-      category,
-      model,
-      details,
-      quantity: Math.max(1, Number(item.quantity) || 1),
-    };
-  }
-
-  /*
-   * LEGACY CART FORMAT
-   *
-   * Old items looked like:
-   * {
-   *   product: "...",
-   *   model: "...",
-   *   quantity: 1
-   * }
-   */
-  if (item.product || item.model) {
-    const name = String(item.product || item.model);
-    const model = item.model
-      ? String(item.model)
-      : undefined;
-
-    return {
-      id: createItemId({
-        kind: "Product",
-        name,
-        model,
-      }),
-      kind: "Product",
-      name,
-      model,
-      quantity: Math.max(1, Number(item.quantity) || 1),
-    };
-  }
-
-  return null;
-}
 
 export default function QuoteCart() {
   const searchParams = useSearchParams();
@@ -151,13 +34,7 @@ export default function QuoteCart() {
         const parsed = JSON.parse(savedCart);
 
         if (Array.isArray(parsed)) {
-          const normalizedItems = parsed
-            .map(normalizeStoredItem)
-            .filter(
-              (item): item is QuoteItem => item !== null
-            );
-
-          setItems(normalizedItems);
+          setItems(normalizeStoredQuoteItems(parsed));
         }
       }
     } catch (error) {
@@ -178,7 +55,7 @@ export default function QuoteCart() {
   |
   | ?product=Battery Torque Guns
   |
-  | ?product=Battery Torque Guns&model=BT10-700
+  | ?product=Battery Torque Guns&model=BTORQ700
   |
   | ?accessory=Hydraulic Coupler
   |
@@ -190,7 +67,7 @@ export default function QuoteCart() {
   |
   | ?product=Hydraulic Hose&details=20 ft Twin-Line Hose
   |
-  | ?product=BT10-700&quantity=2
+  | ?product=BTORQ700&quantity=2
   |
   */
 
@@ -199,30 +76,16 @@ export default function QuoteCart() {
       return;
     }
 
-    const category =
-      searchParams.get("category")?.trim() || "";
+    const productParam = (key: string) =>
+      normalizeBatteryProductName(searchParams.get(key)?.trim() || "");
 
-    const product =
-      searchParams.get("product")?.trim() || "";
-
-    const accessory =
-      searchParams.get("accessory")?.trim() || "";
-
-    const service =
-      searchParams.get("service")?.trim() || "";
-
-    const genericItem =
-      searchParams.get("item")?.trim() ||
-      searchParams.get("name")?.trim() ||
-      "";
-
-    const model =
-      searchParams.get("model")?.trim() || "";
-
-    const details =
-      searchParams.get("details")?.trim() ||
-      searchParams.get("description")?.trim() ||
-      "";
+    const category = productParam("category");
+    const product = productParam("product");
+    const accessory = productParam("accessory");
+    const service = productParam("service");
+    const genericItem = productParam("item") || productParam("name");
+    const model = productParam("model");
+    const details = productParam("details") || productParam("description");
 
     const requestedKind =
       searchParams.get("kind")?.trim() ||
@@ -297,7 +160,7 @@ export default function QuoteCart() {
     const normalizedDetails =
       details || undefined;
 
-    const itemId = createItemId({
+    const itemId = createQuoteItemId({
       kind,
       name,
       category: normalizedCategory,

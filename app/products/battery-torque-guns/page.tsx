@@ -6,9 +6,9 @@ import { TechnicalDownloads } from "@/components/technical-downloads";
 import { batteryTorqueGuns } from "@/data/catalog";
 
 export const metadata: Metadata = {
-  title: "BT Series Digital Battery Torque Guns",
+  title: "BTORQ Series Digital Battery Torque Guns",
   description:
-    "Technical specifications, torque ranges, dimensions, speed, weight, applications, and support information for ToughTorq BT Series digital battery torque guns.",
+    "Technical specifications, torque ranges, dimensions, speed, weight, applications, and support information for ToughTorq BTORQ Series digital battery torque guns.",
 };
 
 function formatNumber(value: unknown) {
@@ -37,7 +37,7 @@ export default function BatteryTorqueGunsPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:px-8 md:py-20 lg:grid-cols-[0.95fr_1.05fr] lg:px-12">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#ed1c24]">
-              BT Series
+              BTORQ Series
             </p>
 
             <h1 className="mt-4 max-w-4xl text-4xl font-bold uppercase leading-[1.05] tracking-tight text-[#3f4448] md:text-6xl">
@@ -78,8 +78,8 @@ export default function BatteryTorqueGunsPage() {
 
           <div className="relative min-h-[360px] md:min-h-[480px]">
             <Image
-              src="/battery-torque-gun.png"
-              alt="ToughTorq BT Series digital battery torque gun"
+              src="/toughtorq-btorq-battery-torque-gun.png"
+              alt="ToughTorq BTORQ Series digital battery torque gun"
               fill
               priority
               className="object-contain"
@@ -123,7 +123,7 @@ export default function BatteryTorqueGunsPage() {
           </p>
 
           <h2 className="mt-3 text-3xl font-semibold text-[#3f4448] md:text-4xl">
-            BT Series technical data
+            BTORQ Series technical data
           </h2>
 
           <p className="mt-4 max-w-3xl leading-8 text-[#555555]">
@@ -238,7 +238,7 @@ export default function BatteryTorqueGunsPage() {
       </section>
 
       <TechnicalDownloads
-        title="BT Series technical resources"
+        title="BTORQ Series technical resources"
         downloads={family.downloads}
       />
 

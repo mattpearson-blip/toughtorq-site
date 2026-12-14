@@ -134,15 +134,15 @@ export const processSteps = [
 ];
 
 export const batteryModels = [
-  { model: "BT05-350", torque: "74 – 369 ft-lbs", drive: '3/4"', diameter: "2.36 in", length: "10.63 in", height: "9.65 in", speed: "26 rpm" },
-  { model: "BT10-700", torque: "96 – 738 ft-lbs", drive: '3/4"', diameter: "2.91 in", length: "10.91 in", height: "9.65 in", speed: "18 rpm" },
-  { model: "BT15-1100", torque: "133 – 1106 ft-lbs", drive: '1"', diameter: "2.99 in", length: "12.48 in", height: "9.65 in", speed: "8 rpm" },
-  { model: "BT20-1500", torque: "184 – 1549 ft-lbs", drive: '1"', diameter: "2.99 in", length: "12.48 in", height: "9.65 in", speed: "6 rpm" },
-  { model: "BT30-2200", torque: "354 – 2286 ft-lbs", drive: '1"', diameter: "3.39 in", length: "13.39 in", height: "9.65 in", speed: "3.5 rpm" },
-  { model: "BT40-3000", torque: "479 – 2950 ft-lbs", drive: '1"', diameter: "3.74 in", length: "13.78 in", height: "9.65 in", speed: "3.2 rpm" },
-  { model: "BT50-3600", torque: "627 – 3688 ft-lbs", drive: '1-1/2"', diameter: "4.06 in", length: "13.98 in", height: "9.65 in", speed: "2.5 rpm" },
-  { model: "BT60-4500", torque: "811 – 4425 ft-lbs", drive: '1-1/2"', diameter: "4.33 in", length: "15.75 in", height: "9.65 in", speed: "1.8 rpm" },
-  { model: "BT80-6000", torque: "1402 – 5900 ft-lbs", drive: '1-1/2"', diameter: "4.53 in", length: "16.34 in", height: "9.65 in", speed: "1.5 rpm" },
+  { model: "BTORQ350", torque: "74 – 369 ft-lbs", drive: '3/4"', diameter: "2.36 in", length: "10.63 in", height: "9.65 in", speed: "26 rpm" },
+  { model: "BTORQ700", torque: "96 – 738 ft-lbs", drive: '3/4"', diameter: "2.91 in", length: "10.91 in", height: "9.65 in", speed: "18 rpm" },
+  { model: "BTORQ1000", torque: "133 – 1106 ft-lbs", drive: '1"', diameter: "2.99 in", length: "12.48 in", height: "9.65 in", speed: "8 rpm" },
+  { model: "BTORQ1500", torque: "184 – 1549 ft-lbs", drive: '1"', diameter: "2.99 in", length: "12.48 in", height: "9.65 in", speed: "6 rpm" },
+  { model: "BTORQ2200", torque: "354 – 2286 ft-lbs", drive: '1"', diameter: "3.39 in", length: "13.39 in", height: "9.65 in", speed: "3.5 rpm" },
+  { model: "BTORQ2900", torque: "479 – 2950 ft-lbs", drive: '1"', diameter: "3.74 in", length: "13.78 in", height: "9.65 in", speed: "3.2 rpm" },
+  { model: "BTORQ3600", torque: "627 – 3688 ft-lbs", drive: '1-1/2"', diameter: "4.06 in", length: "13.98 in", height: "9.65 in", speed: "2.5 rpm" },
+  { model: "BTORQ4400", torque: "811 – 4425 ft-lbs", drive: '1-1/2"', diameter: "4.33 in", length: "15.75 in", height: "9.65 in", speed: "1.8 rpm" },
+  { model: "BTORQ6000", torque: "1402 – 5900 ft-lbs", drive: '1-1/2"', diameter: "4.53 in", length: "16.34 in", height: "9.65 in", speed: "1.5 rpm" },
 ];
 
 export const batteryFeatures = [
@@ -170,7 +170,7 @@ export const batteryAdvantages = [
   },
   {
     title: "Trusted battery platform",
-    text: "The BT Series is positioned around a battery ecosystem users already recognize, helping reduce friction in adoption and improving day-to-day usability.",
+    text: "The BTORQ Series is positioned around a battery ecosystem users already recognize, helping reduce friction in adoption and improving day-to-day usability.",
   },
   {
     title: "Repeatable torque control",
@@ -178,7 +178,7 @@ export const batteryAdvantages = [
   },
   {
     title: "Built for industrial use",
-    text: "These are not light-duty consumer tools. The BT Series should be positioned as premium industrial equipment built for demanding use conditions.",
+    text: "These are not light-duty consumer tools. The BTORQ Series should be positioned as premium industrial equipment built for demanding use conditions.",
   },
 ];
 
@@ -191,15 +191,15 @@ export const batteryWhyChoose = [
 
 export const batteryFaqs = [
   {
-    q: "What torque range does the BT Series cover?",
-    a: "The BT Series covers approximately 74 ft-lbs up to 5,900 ft-lbs across the current lineup, giving the platform broad usefulness from lighter maintenance work to larger industrial tightening applications.",
+    q: "What torque range does the BTORQ Series cover?",
+    a: "The BTORQ Series covers approximately 74 ft-lbs up to 5,900 ft-lbs across the current lineup, giving the platform broad usefulness from lighter maintenance work to larger industrial tightening applications.",
   },
   {
-    q: "Are the BT Series models intended for industrial use or light commercial work?",
+    q: "Are the BTORQ Series models intended for industrial use or light commercial work?",
     a: "They should be positioned as premium industrial tools built for serious bolting applications, field service, maintenance programs, and production environments rather than light-duty contractor use.",
   },
   {
-    q: "Can the BT Series support custom reaction arms?",
+    q: "Can the BTORQ Series support custom reaction arms?",
     a: "Yes. A key part of the positioning is the ability to support custom reaction arms for application-specific requirements and tighter field access conditions.",
   },
   {
